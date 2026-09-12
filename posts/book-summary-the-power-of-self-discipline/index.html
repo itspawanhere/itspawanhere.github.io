@@ -21,7 +21,7 @@ Today I am going to summarize the book &ldquo;The Power of self-discipline&rdquo
 <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
 <script type="text/x-mathjax-config">MathJax.Hub.Config({ tex2jax: { inlineMath: [['$','$'], ['\\(','\\)']] } });</script>
 
-<link rel="stylesheet" href="https://itspawanhere.com/css/app.min.38883d91c916f47df92d9e7ff204a101a105e8e11de8960f2f6de0c17ee32b5d.css" integrity="sha256-OIg9kckW9H35LZ5/8gShAaEF6OEd6JYPL23gwX7jK10=" /></head>
+<link rel="stylesheet" href="https://itspawanhere.com/css/app.min.b2f14fa66f35d915356bf01a8ff28357016843edc2c2a39901ebcb48c7065e66.css" integrity="sha256-svFPpm812RU1a/Aaj/KDVwFoQ+3CwqOZAevLSMcGXmY=" /></head>
 
   <body class="max-w-screen-md mx-auto px-4 md:px-0">
     <div class="header">
@@ -147,6 +147,24 @@ Today I am going to summarize the book &ldquo;The Power of self-discipline&rdquo
     </div>
   
     <main id="content">
+
+
+<div id="reading-progress-bar" class="fixed top-0 left-0 h-1 bg-accent-600 z-50" style="width: 0%;"></div>
+<script>
+  (function () {
+    var bar = document.getElementById('reading-progress-bar');
+
+    function updateProgress() {
+      var scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      var progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+      bar.style.width = progress + '%';
+    }
+
+    document.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
+  })();
+</script>
+
 
 <article class="flex flex-col gap-10">
   <header class="flex flex-col gap-2">
@@ -309,5 +327,24 @@ Today I am going to summarize the book &ldquo;The Power of self-discipline&rdquo
   </ul>
 </div>
 
-</footer></body>
+</footer><script>
+      document.addEventListener('click', function (event) {
+        const button = event.target.closest('.copy-code-button');
+        if (!button) return;
+
+        const wrapper = button.closest('.code-block-wrapper');
+        const code = wrapper.querySelector('pre');
+        if (!code) return;
+
+        navigator.clipboard.writeText(code.innerText).then(function () {
+          const label = button.querySelector('.copy-label');
+          const original = label.textContent;
+          label.textContent = 'Copied!';
+          setTimeout(function () {
+            label.textContent = original;
+          }, 1500);
+        });
+      });
+    </script>
+  </body>
 </html>

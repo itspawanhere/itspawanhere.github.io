@@ -20,7 +20,7 @@
 <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
 <script type="text/x-mathjax-config">MathJax.Hub.Config({ tex2jax: { inlineMath: [['$','$'], ['\\(','\\)']] } });</script>
 
-<link rel="stylesheet" href="https://itspawanhere.com/css/app.min.38883d91c916f47df92d9e7ff204a101a105e8e11de8960f2f6de0c17ee32b5d.css" integrity="sha256-OIg9kckW9H35LZ5/8gShAaEF6OEd6JYPL23gwX7jK10=" /></head>
+<link rel="stylesheet" href="https://itspawanhere.com/css/app.min.b2f14fa66f35d915356bf01a8ff28357016843edc2c2a39901ebcb48c7065e66.css" integrity="sha256-svFPpm812RU1a/Aaj/KDVwFoQ+3CwqOZAevLSMcGXmY=" /></head>
 
   <body class="max-w-screen-md mx-auto px-4 md:px-0">
     <div class="header">
@@ -160,9 +160,9 @@
   
 </div>
 
-<section class="flex flex-col gap-10">
+<section class="flex flex-col divide-y divide-gray-100 dark:divide-gray-800">
   
-    <article class="flex flex-col gap-1">
+    <article class="flex flex-col gap-1 py-8 first:pt-0 last:pb-0">
   <h1>
     <a href="https://itspawanhere.com/posts/the-inevitable-book-highlights/">Highlights from Kevin Kelly&#39;s book - &#39;The Inevitable&#39;</a>
   </h1>
@@ -224,5 +224,24 @@
   </ul>
 </div>
 
-</footer></body>
+</footer><script>
+      document.addEventListener('click', function (event) {
+        const button = event.target.closest('.copy-code-button');
+        if (!button) return;
+
+        const wrapper = button.closest('.code-block-wrapper');
+        const code = wrapper.querySelector('pre');
+        if (!code) return;
+
+        navigator.clipboard.writeText(code.innerText).then(function () {
+          const label = button.querySelector('.copy-label');
+          const original = label.textContent;
+          label.textContent = 'Copied!';
+          setTimeout(function () {
+            label.textContent = original;
+          }, 1500);
+        });
+      });
+    </script>
+  </body>
 </html>

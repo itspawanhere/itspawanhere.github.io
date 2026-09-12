@@ -147,6 +147,24 @@
   
     <main id="content">
 
+
+<div id="reading-progress-bar" class="fixed top-0 left-0 h-1 bg-accent-600 z-50" style="width: 0%;"></div>
+<script>
+  (function () {
+    var bar = document.getElementById('reading-progress-bar');
+
+    function updateProgress() {
+      var scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      var progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+      bar.style.width = progress + '%';
+    }
+
+    document.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
+  })();
+</script>
+
+
 <article class="flex flex-col gap-10">
   <header class="flex flex-col gap-2">
     <h2 class="title-large">Markdown Cheat Sheet</h2>
@@ -273,21 +291,41 @@
 <h1 id="code">Code</h1>
 <hr>
 <p>Inline <code>code</code> has <code>back-ticks around</code> it.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">var</span> s <span style="color:#ff79c6">=</span> <span style="color:#f1fa8c">&#34;JavaScript syntax highlighting&#34;</span>;
-</span></span><span style="display:flex;"><span>alert(s);
-</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>s <span style="color:#ff79c6">=</span> <span style="color:#f1fa8c">&#34;Python syntax highlighting&#34;</span>
-</span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(s)
-</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plain" data-lang="plain"><span style="display:flex;"><span>No language indicated, so no syntax highlighting.
-</span></span><span style="display:flex;"><span>But let&#39;s throw in a &lt;b&gt;tag&lt;/b&gt;.
-</span></span></code></pre></div><p>You can remove line numbers, change the highlighting theme, and more. See <a href="https://gohugo.io/content-management/syntax-highlighting/">Syntax Highlighting</a> and <a href="https://gohugo.io/getting-started/configuration-markup/#highlight/">Highlight</a>.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c" data-lang="c"><span style="display:flex;"><span><span style="color:#ff79c6">#include</span> <span style="color:#ff79c6">&lt;stdio.h&gt;</span><span style="color:#ff79c6">
+<div class="code-block-wrapper group relative">
+  <button type="button" class="copy-code-button" aria-label="Copy code to clipboard" title="Copy">
+    <span class="copy-label">Copy</span>
+  </button>
+  <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">var</span> s <span style="color:#ff79c6">=</span> <span style="color:#f1fa8c">&#34;JavaScript syntax highlighting&#34;</span>;
+</span></span><span style="display:flex;"><span>alert(s);</span></span></code></pre></div>
+</div>
+<div class="code-block-wrapper group relative">
+  <button type="button" class="copy-code-button" aria-label="Copy code to clipboard" title="Copy">
+    <span class="copy-label">Copy</span>
+  </button>
+  <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>s <span style="color:#ff79c6">=</span> <span style="color:#f1fa8c">&#34;Python syntax highlighting&#34;</span>
+</span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(s)</span></span></code></pre></div>
+</div>
+<div class="code-block-wrapper group relative">
+  <button type="button" class="copy-code-button" aria-label="Copy code to clipboard" title="Copy">
+    <span class="copy-label">Copy</span>
+  </button>
+  <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plain" data-lang="plain"><span style="display:flex;"><span>No language indicated, so no syntax highlighting.
+</span></span><span style="display:flex;"><span>But let&#39;s throw in a &lt;b&gt;tag&lt;/b&gt;.</span></span></code></pre></div>
+</div>
+<p>You can remove line numbers, change the highlighting theme, and more. See <a href="https://gohugo.io/content-management/syntax-highlighting/">Syntax Highlighting</a> and <a href="https://gohugo.io/getting-started/configuration-markup/#highlight/">Highlight</a>.</p>
+<div class="code-block-wrapper group relative">
+  <button type="button" class="copy-code-button" aria-label="Copy code to clipboard" title="Copy">
+    <span class="copy-label">Copy</span>
+  </button>
+  <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c" data-lang="c"><span style="display:flex;"><span><span style="color:#ff79c6">#include</span> <span style="color:#ff79c6">&lt;stdio.h&gt;</span><span style="color:#ff79c6">
 </span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd">int</span> <span style="color:#50fa7b">main</span>()
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>    <span style="color:#50fa7b">printf</span>(<span style="color:#f1fa8c">&#34;Hello, World!</span><span style="color:#f1fa8c">\n</span><span style="color:#f1fa8c">&#34;</span>);
 </span></span><span style="display:flex;"><span>    <span style="color:#ff79c6">return</span> <span style="color:#bd93f9">0</span>;
-</span></span><span style="display:flex;"><span>}
-</span></span></code></pre></div><h1 id="alerts">Alerts</h1>
+</span></span><span style="display:flex;"><span>}</span></span></code></pre></div>
+</div>
+<h1 id="alerts">Alerts</h1>
 <hr>
 
 
@@ -520,5 +558,24 @@ apply the scroll-auto utility on hover.</p>
   </ul>
 </div>
 
-</footer></body>
+</footer><script>
+      document.addEventListener('click', function (event) {
+        const button = event.target.closest('.copy-code-button');
+        if (!button) return;
+
+        const wrapper = button.closest('.code-block-wrapper');
+        const code = wrapper.querySelector('pre');
+        if (!code) return;
+
+        navigator.clipboard.writeText(code.innerText).then(function () {
+          const label = button.querySelector('.copy-label');
+          const original = label.textContent;
+          label.textContent = 'Copied!';
+          setTimeout(function () {
+            label.textContent = original;
+          }, 1500);
+        });
+      });
+    </script>
+  </body>
 </html>
