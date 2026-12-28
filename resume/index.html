@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en-US" class="scroll-smooth dark">
+  <head>
+
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Resume</title>
+<meta
+  name="description"
+  content="Software Engineer and Technical Lead with 10&#43; years of experience building backend systems, distributed systems, and data platforms. I have worked across system architecture, large-scale data processing, cloud infrastructure, performance optimization, reliability, and production operations."
+/>
+<link rel="canonical" href="https://itspawanhere.com/resume/" />
+<link rel="robots" href="/robots.txt" />
+
+<link rel="icon" type="image/x-icon" href="/icons/favicon.ico" />
+
+
+
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+<script type="text/x-mathjax-config">MathJax.Hub.Config({ tex2jax: { inlineMath: [['$','$'], ['\\(','\\)']] } });</script>
+
+<link rel="stylesheet" href="https://itspawanhere.com/css/app.min.3c7a032d52f324528e869f31e7506952fc17510ea884e73de4e7fcfa10ba41c7.css" integrity="sha256-PHoDLVLzJFKOhp8x51BpUvwXUQ6ohOc95Of8+hC6Qcc=" /></head>
+
+  <body class="max-w-screen-md mx-auto px-4 md:px-0">
+    <div class="header">
+      <header class="flex flex-col sm:flex-row items-center gap-5 sm:gap-10 pt-16 py-12">
+   
+
+
+<div class="flex-none w-20 h-20 rounded-full overflow-hidden">
+  <a href="https://itspawanhere.com/">
+    <img
+      srcset="/img/profile-picture_hu_694367fffef283ec.jpg 80w"
+      src="/img/profile-picture.jpg"
+      width="1080"
+      height="1538"
+      alt="Pawan Kumar"
+    />
+  </a>
+</div>
+
+  
+  <div class="flex flex-col gap-5">
+    <a href="https://itspawanhere.com/">
+  <h1 id="site-title">Pawan Kumar</h1>
+</a>
+ 
+    <nav>
+  <ul>
+     
+    
+    <li>
+      <a href="/" class="">
+        Home
+      </a>
+    </li>
+    
+    <li>
+      <a href="/posts" class="">
+        Posts
+      </a>
+    </li>
+    
+    <li>
+      <a href="/lists" class="">
+        Lists
+      </a>
+    </li>
+    
+    <li>
+      <a href="/resume" class=" active ">
+        Resume
+      </a>
+    </li>
+    
+    <li>
+      <a href="/now" class="">
+        Now
+      </a>
+    </li>
+    
+    <li>
+      <a href="/contact" class="">
+        Contact
+      </a>
+    </li>
+    
+  </ul>
+</nav>
+
+  </div>
+</header>
+
+      <button class="toggle-theme" aria-label="Toggle Theme" title="Toggle Theme" onclick="toggleTheme()">
+  <span class="theme-icon light"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+</svg> </span>
+  <span class="theme-icon dark"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+</svg> </span>
+</button>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const theme = localStorage.getItem('theme');
+
+    if (!theme || theme === 'light') {
+      setTheme('light');
+    } else {
+      setTheme(theme);
+    }
+  });
+
+  function setTheme(theme) {
+    const html = document.querySelector('html');
+    localStorage.setItem('theme', theme);
+
+    if (theme === 'light') {
+      if (html.classList.contains('dark')) {
+        document.querySelector('html').classList.remove('dark');
+      }
+
+      document.querySelector('.theme-icon.light').style.display = 'none';
+      document.querySelector('.theme-icon.dark').style.display = 'block';
+    } else {
+      if (!html.classList.contains('dark')) {
+        document.querySelector('html').classList.add('dark');
+      }
+
+      document.querySelector('.theme-icon.dark').style.display = 'none';
+      document.querySelector('.theme-icon.light').style.display = 'block';
+    }
+  }
+
+  function toggleTheme() {
+    const theme = localStorage.getItem('theme');
+
+    if (theme === 'light') {
+      setTheme('dark');
+    } else {
+      setTheme('light');
+    }
+  }
+</script>
+    </div>
+  
+    <main id="content">
+
+
+
+
+<div class="flex flex-col gap-1">
+  <h1 class="text-2xl font-extrabold">
+    
+      Resume
+      
+    </h1>
+  
+  
+    <p>Software Engineer and Technical Lead with 10+ years of experience building backend systems, distributed systems, and data platforms. I have worked across system architecture, large-scale data processing, cloud infrastructure, performance optimization, reliability, and production operations.</p>
+<p>At Sophos, I work on the Data Platform team building systems for an AWS-based data lake and security analytics platform. My work includes Apache Iceberg and Hudi data pipelines, high-performance query systems, metadata indexing, batch detection frameworks, and data retrieval optimization. I also lead and mentor engineers, drive architectural decisions, and work across teams to improve engineering practices and system reliability.</p>
+<p>I enjoy solving complex engineering problems where scalability, performance, reliability, and simplicity matter.</p>
+<p>Before Sophos, I worked at o9 Solutions, Goldman Sachs, Eureka AI, and Samsung Research Institute, where I built proprietary databases and query systems, data pipelines, enterprise applications, analytics platforms, distributed services, and user-facing products.</p>
+<p>I hold a Master&rsquo;s degree in Computer Science from IIT Kanpur and a Bachelor&rsquo;s degree in Computer Science and Engineering from IIT Guwahati.</p>
+<h2 id="contact-information">Contact Information</h2>
+<ul>
+<li><strong>Email:</strong> <a href="mailto:pawanwrites93@gmail.com">pawanwrites93@gmail.com</a></li>
+<li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/itspawanhere">itspawanhere</a></li>
+<li><strong>GitHub:</strong> <a href="https://github.com/itspawanhere">itspawanhere</a></li>
+</ul>
+<h2 id="professional-experience">Professional Experience</h2>
+<h3 id="sophos-bangalore-india">Sophos, Bangalore, India</h3>
+<p><strong>Senior Software Engineer II</strong><br>
+<em>October 2023 - Present</em></p>
+<p>At Sophos, I work on the Data Platform team responsible for the end-to-end lifecycle of security telemetry within an AWS-based data lake, including data ingestion, storage, processing, querying, and retrieval.</p>
+<ul>
+<li>
+<p><strong>Apache Iceberg Data Lake:</strong> Built a new Apache Iceberg-based data pipeline for XDR, MDR, firewall, and other telemetry sources, replacing a legacy Hive-based pipeline. Improved query performance by approximately <strong>2x</strong>, reduced storage requirements by approximately <strong>30%</strong>, and made data available in the S3 data lake <strong>50%+ sooner</strong>.</p>
+<p>Added S3 write support, time-travel queries for auditing, and automated table maintenance including compaction, snapshot expiration, and data cleanup.</p>
+<p><strong>Technologies:</strong> Java, Spring Boot, Kafka, Apache Iceberg, AWS Glue, Athena, Grafana, Logz, Metabase.</p>
+</li>
+<li>
+<p><strong>Batch Detection &amp; ETL Platform:</strong> Built a scalable batch detection framework on Amazon MWAA (Airflow) that enables threat researchers to onboard and execute custom detection workflows with minimal engineering effort.</p>
+<p>Designed support for multi-phase execution, customer segmentation by licensing tier, and ETL pipelines before detection runs. The framework reduced threat-detection turnaround time by nearly <strong>10x</strong>.</p>
+<p><strong>Technologies:</strong> AWS, Airflow, Kafka, Trino, Avro, Redis, Python, Terraform.</p>
+</li>
+<li>
+<p><strong>Location Indexer - Sophos Search &amp; Insights:</strong> Built a metadata indexing system for telemetry Hudi tables that maps tenant and time-range queries to the exact Parquet files containing the required data.</p>
+<p>Replaced expensive S3 fan-out scans with metadata-driven file resolution and Parquet footer range requests, reducing S3 reads by approximately <strong>99%</strong>. Built Kafka-driven indexing pipelines into Mach5/OpenSearch and integrated DuckDB for query execution over resolved Parquet subsets.</p>
+<p><strong>Technologies:</strong> Java, Kafka, AWS S3/SQS, Apache Hudi, OpenSearch/Mach5, DuckDB, Terraform.</p>
+</li>
+<li>
+<p><strong>Data Lake Search Accelerator:</strong> Built a custom Trino plugin that uses Elasticsearch metadata to resolve file paths for query filters, including regex filters. The plugin prunes unnecessary splits and reads only matching Parquet files from the Iceberg-backed data lake, significantly reducing the amount of data scanned for selective queries.</p>
+<p><strong>Technologies:</strong> Java, Trino, Elasticsearch, Apache Iceberg, Kafka, AWS.</p>
+</li>
+<li>
+<p><strong>Technical Leadership:</strong> Lead and mentor <strong>5+ engineers</strong>, driving architectural decisions, engineering standards, cross-team collaboration, and ownership of production systems. Focus on improving team productivity, code quality, and engineering practices.</p>
+</li>
+</ul>
+<h3 id="o9-solutions-bangalore-india">o9 Solutions, Bangalore, India</h3>
+<p><strong>Senior Software Engineer I</strong><br>
+<em>August 2021 - September 2023</em></p>
+<ul>
+<li>
+<p><strong>Integrated Business Planning Language (IBPL):</strong> Enhanced o9&rsquo;s proprietary query language with enterprise capabilities including audit, sharing, and upsert operations. Built scalable ANTLR-based parsing and execution flows for complex queries while enforcing secure row-level authorization across millions of records.</p>
+<p>Improved query response time by approximately <strong>40%</strong> using Redis-based caching and reduced repeated database load.</p>
+<p><strong>Technologies:</strong> C#, SQL Server, Redis, RabbitMQ, ANTLR, Visual Studio.</p>
+</li>
+<li>
+<p><strong>Lightweight Scenarios &amp; Scenario Sharing:</strong> Designed and implemented lightweight what-if scenarios for o9&rsquo;s proprietary database, minimizing data replication and memory consumption.</p>
+<p>Built scenario-sharing capabilities that allowed complete what-if versions of datasets to be shared with users and roles in read-only or read/write modes.</p>
+<p><strong>Technologies:</strong> C#, SQL Server, Redis, RabbitMQ, Solr, MongoDB.</p>
+</li>
+<li>
+<p><strong>Audit Trail:</strong> Built a comprehensive auditing framework for o9&rsquo;s proprietary database, tracking transactions across the system and improving transparency, accountability, and data integrity.</p>
+<p>Reduced transaction tracking time by approximately <strong>90%</strong>, enabling faster investigation and decision-making.</p>
+<p><strong>Technologies:</strong> Java, Spring Boot, Hadoop, Lucene, Protobuf, HBase, SQL Server.</p>
+</li>
+<li>
+<p><strong>Data Governance &amp; Authorization:</strong> Designed measure-based and time-based ACL mechanisms that enabled dynamic, context-aware access control for enterprise-scale data operations.</p>
+</li>
+<li>
+<p><strong>Service Health Monitoring:</strong> Designed and implemented a centralized service health monitoring system that provided real-time visibility into the performance and configuration of Java-based microservices.</p>
+<p>Improved SLA compliance by more than <strong>20%</strong>, while reducing downtime and accelerating root-cause analysis.</p>
+<p><strong>Technologies:</strong> Java, Spring Boot, RabbitMQ, Elasticsearch, Kibana.</p>
+</li>
+</ul>
+<h3 id="goldman-sachs-bangalore-india">Goldman Sachs, Bangalore, India</h3>
+<p><strong>Engineering Associate</strong><br>
+<em>January 2021 - July 2021</em></p>
+<ul>
+<li>
+<p><strong>LUMOS:</strong> Enhanced an internal desktop application used by Goldman Sachs employees to centralize workflows, support tickets, and notifications.</p>
+<p>Added message boards, outage notifications, and ticket prioritization capabilities to reduce turnaround time for support requests. The improvements resulted in an efficiency increase of more than <strong>30%</strong>.</p>
+<p><strong>Technologies:</strong> Angular, Electron, TypeScript, SQLite, HTML, CSS, Java, Spring Boot.</p>
+</li>
+</ul>
+<h3 id="eureka-ai-bangalore-india">Eureka AI, Bangalore, India</h3>
+<p><strong>Senior Software Engineer</strong><br>
+<em>January 2020 - January 2021</em></p>
+<p><strong>Software Engineer</strong><br>
+<em>June 2018 - December 2019</em></p>
+<ul>
+<li>
+<p><strong>Data Pipeline - Pipecore:</strong> Built an advanced data transformation and integration platform capable of automating ingestion and transformation of datasets from multiple telecommunications providers into Eureka AI&rsquo;s internal format.</p>
+<p>Supported efficient data movement between systems including Hive and Elasticsearch, improving overall data-pipeline efficiency by more than <strong>3x</strong>.</p>
+<p><strong>Technologies:</strong> Java, Hadoop, Oozie, Spark, Hive, Python, Kafka, Elasticsearch, Kibana.</p>
+</li>
+<li>
+<p><strong>Eureka User Profile Store:</strong> Designed and developed the backend and UI for a platform that enabled exploration of telecommunications users through flexible filtering and REST APIs.</p>
+<p>Built dynamic data visualization capabilities that allowed clients to generate intelligence reports for selected user segments. The platform contributed to <strong>6 telcos across 5 countries</strong> becoming customers.</p>
+<p><strong>Technologies:</strong> Java, Spring Boot, Elasticsearch, React, Bootstrap, ChartJS.</p>
+</li>
+<li>
+<p><strong>Contact Tracing:</strong> Developed a user-tracing platform using telecommunications data, with user consent, to identify potential sources and locations of COVID-19 exposure.</p>
+<p>Integrated Point-of-Interest data to help identify potential infection sites. The platform was used by government agencies to help track and minimize the spread of COVID-19.</p>
+<p><strong>Technologies:</strong> Apache Druid, Spring Boot, React, Leaflet.</p>
+</li>
+<li>
+<p><strong>Eureka Omni:</strong> Developed a customizable dashboard and reporting platform that allowed users to compose dashboards from existing or new widgets and generate reports in multiple formats.</p>
+<p><strong>Technologies:</strong> Cube.js, Spring Boot, React.</p>
+</li>
+<li>
+<p><strong>Credit Score Platform:</strong> Built an end-to-end system for ingesting credit-score data from the Eureka AI engine into Hive and Elasticsearch.</p>
+<p>Enabled clients to retrieve credit scores using mobile numbers or national IDs.</p>
+<p><strong>Technologies:</strong> Java, Spring Boot, Hive, Elasticsearch, React.</p>
+</li>
+<li>
+<p><strong>Campaign Management System:</strong> Designed and implemented a campaign-management platform that enabled Campaign Directors to create and manage campaigns for targeted customer segments.</p>
+<p>Solved the challenge of matching optimal users to campaigns during simultaneous executions and supported large-scale campaign execution with BI and analytics integration.</p>
+<p><strong>Technologies:</strong> Spring Boot, MySQL, React.</p>
+</li>
+</ul>
+<h3 id="samsung-research-institute--samsung-electronics-bangalore-india">Samsung Research Institute / Samsung Electronics, Bangalore, India</h3>
+<p><strong>Senior Software Engineer</strong><br>
+<em>March 2016 - July 2016</em></p>
+<p><strong>Software Engineer</strong><br>
+<em>June 2014 - March 2016</em></p>
+<ul>
+<li>
+<p><strong>Samsung Email - Zero Inbox:</strong> Implemented an IFTT-style automation capability that generated events, tasks, and reminders from email content, helping users maintain a zero-inbox workflow.</p>
+<p>Also implemented a priority inbox capability using information-retrieval techniques to improve email productivity.</p>
+<p><strong>Technologies:</strong> Android, Java, Information Retrieval.</p>
+</li>
+<li>
+<p><strong>Google Drive Integration:</strong> Led development of a Google Drive integration for Samsung Email, allowing users to save email attachments directly to Google Drive.</p>
+<p><strong>Technologies:</strong> Android, Java, Google Drive SDK.</p>
+</li>
+<li>
+<p><strong>Splitbilling:</strong> Engineered a billing and usage-monitoring system that enabled administrators to track call, SMS, and data usage across personal and enterprise accounts through a unified dashboard.</p>
+<p>The system helped reduce company expenses associated with personal usage.</p>
+<p><strong>Technologies:</strong> Python, MongoDB, Flask, JavaScript, Bootstrap.</p>
+</li>
+</ul>
+<h3 id="indian-institute-of-technology-kanpur">Indian Institute of Technology, Kanpur</h3>
+<p><strong>Graduate Teaching Assistant</strong><br>
+<em>July 2016 - May 2018</em></p>
+<ul>
+<li>Served as a Teaching Assistant for the Computer Science department at IIT Kanpur.</li>
+<li>Assisted students with coursework and academic activities.</li>
+<li>Worked as a Teaching Assistant for the <strong>Design and Analysis of Algorithms</strong> course.</li>
+</ul>
+<h2 id="side-projects">Side Projects</h2>
+<h3 id="psfuturemailcom---future-letter-platform"><a href="https://psfuturemail.com">PSFutureMail.com</a> - Future Letter Platform</h3>
+<p>Designed and built a full-stack platform for preserving memories, goals, and reflections for future delivery.</p>
+<p>Implemented secure authentication, long-term scheduling and delivery workflows, draft management, reminders, referrals, payments, and community features including public letters, likes, and engagement.</p>
+<p><strong>Technologies:</strong> Next.js, TypeScript, Firebase, Firestore, Resend, Tailwind CSS.</p>
+<h3 id="psdiarycom---personal-journaling-saas"><a href="https://psdiary.com">PSDiary.com</a> - Personal Journaling SaaS</h3>
+<p>Built a full-stack journaling platform that helps users capture thoughts, develop writing habits, and gain insights through analytics and AI-powered summaries.</p>
+<p>Implemented secure authentication, autosave, achievements, PDF export, and a responsive cross-device experience using a serverless cloud architecture.</p>
+<p><strong>Technologies:</strong> Next.js, TypeScript, Firebase, Firestore, Resend, Tailwind CSS.</p>
+<h3 id="conduit---peer-to-peer-ai-inference-gateway">Conduit - Peer-to-Peer AI Inference Gateway</h3>
+<p>Built a distributed AI inference gateway that routes requests from clients to GPU workers without relying on a central database or message broker.</p>
+<p>Gateway instances share tenant state, API keys, quotas, and usage information peer-to-peer using the Holepunch stack.</p>
+<p>Supports the OpenAI Chat Completions API with streaming, per-tenant rate limiting, and intelligent worker scheduling based on available VRAM and model affinity.</p>
+<p>Deployed as a Dockerized multi-node cluster with a CLI for live interaction.</p>
+<p><strong>Technologies:</strong> Node.js, Autobase, Hyperswarm, Hyperbee, Fastify, Docker.</p>
+<h2 id="education">Education</h2>
+<h3 id="indian-institute-of-technology-kanpur-1">Indian Institute of Technology, Kanpur</h3>
+<p><strong>Master of Science (M.S.), Computer Science</strong><br>
+<em>July 2016 - May 2018</em></p>
+<h3 id="indian-institute-of-technology-guwahati">Indian Institute of Technology, Guwahati</h3>
+<p><strong>Bachelor of Technology (B.Tech), Computer Science and Engineering</strong><br>
+<em>July 2010 - April 2014</em></p>
+<h2 id="awards-and-honors">Awards and Honors</h2>
+<ul>
+<li>
+<p><strong>Jury&rsquo;s Favorite Award - o9 Solutions Hackathon</strong><br>
+Won the Jury&rsquo;s Favorite Award for building a customer-support bot using LangChain and OpenAI&rsquo;s ChatGPT APIs.<br>
+<em>September 2023</em></p>
+</li>
+<li>
+<p><strong>Employee of the Quarter - o9 Solutions</strong><br>
+Recognized as Employee of the Quarter for outstanding contributions and achievements.<br>
+<em>January 2023</em></p>
+</li>
+<li>
+<p><strong>Tizen App Award - Samsung</strong><br>
+Won a Samsung Tizen phone for creating a holiday planner application published on the Tizen Store.<br>
+<em>May 2015</em></p>
+</li>
+<li>
+<p><strong>Merit-cum-Means Scholarship - IIT Guwahati</strong><br>
+Awarded for outstanding academic performance over four consecutive years.<br>
+<em>2010 - 2014</em></p>
+</li>
+<li>
+<p><strong>Top 0.18% - Joint Entrance Examination</strong><br>
+Achieved a rank within the top 0.18% among more than 500,000 candidates.<br>
+<em>May 2010</em></p>
+</li>
+<li>
+<p><strong>Certificate of Merit - CBSE</strong><br>
+Recognized among the top 0.1% of students nationwide in Social Science.<br>
+<em>May 2008</em></p>
+</li>
+<li>
+<p><strong>First Prize - State-Level Essay Competition</strong><br>
+Won first place in a state-level essay competition.<br>
+<em>May 2007</em></p>
+</li>
+</ul>
+<h2 id="skills">Skills</h2>
+<h3 id="programming">Programming</h3>
+<p>Java, Python, Go (Golang), JavaScript, TypeScript, SQL, Unix Shell/Scripting</p>
+<h3 id="backend--distributed-systems">Backend &amp; Distributed Systems</h3>
+<p>Spring Boot, GraphQL, Kafka, RabbitMQ, Redis, Valkey, REST APIs</p>
+<h3 id="data-engineering--data-platforms">Data Engineering &amp; Data Platforms</h3>
+<p>Apache Iceberg, Apache Hudi, Apache Spark, Airflow, Hadoop, Hive, Trino, Elasticsearch, OpenSearch, DuckDB</p>
+<h3 id="databases--storage">Databases &amp; Storage</h3>
+<p>PostgreSQL, SQL Server, MongoDB, HBase, Elasticsearch, Redis, Valkey, Firestore</p>
+<h3 id="cloud-devops--infrastructure">Cloud, DevOps &amp; Infrastructure</h3>
+<p>AWS, GCP, Docker, Kubernetes, Terraform, Jenkins, Git, Nginx, Vercel</p>
+<h3 id="frontend">Frontend</h3>
+<p>React, Next.js, Tailwind CSS, shadcn/ui, Angular, Electron</p>
+<h3 id="observability--operations">Observability &amp; Operations</h3>
+<p>Grafana, ELK Stack, Kibana, Logz, Metabase, CI/CD</p>
+<h2 id="certifications">Certifications</h2>
+<ul>
+<li><strong>AWS Essential Training for Developers</strong></li>
+<li><strong>Learning Kubernetes</strong></li>
+</ul>
+<h2 id="languages">Languages</h2>
+<ul>
+<li><strong>English:</strong> Full Professional Proficiency</li>
+<li><strong>Hindi:</strong> Native or Bilingual</li>
+</ul>
+
+  
+</div>
+
+<section class="flex flex-col divide-y divide-gray-100 dark:divide-gray-800">
+  
+</section>
+
+
+
+
+    </main><footer class="pt-5 pb-10 grid gap-3 sm:grid-cols-2">
+    <div class="text-xs font-semibold text-gray-500 order-2 sm:order-1">
+  © 2026 -
+  <a href="https://itspawanhere.com/">Pawan Kumar</a> 
+</div>
+
+    <div class="order-1 sm:order-2">
+  <ul class="flex sm:justify-end gap-5">
+    
+    
+    <li>    
+      <a href="https://twitter.com/itspawanhere" target="_blank" rel="noopener noreferrer">Twitter</a>
+    </li>
+    
+    <li>    
+      <a href="https://linkedin.com/in/itspawanhere" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </li>
+    
+    <li>    
+      <a href="https://github.com/itspawanhere" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </li>
+    
+    
+  </ul>
+</div>
+
+</footer><script>
+      document.addEventListener('click', function (event) {
+        const button = event.target.closest('.copy-code-button');
+        if (!button) return;
+
+        const wrapper = button.closest('.code-block-wrapper');
+        const code = wrapper.querySelector('pre');
+        if (!code) return;
+
+        navigator.clipboard.writeText(code.innerText).then(function () {
+          const label = button.querySelector('.copy-label');
+          const original = label.textContent;
+          label.textContent = 'Copied!';
+          setTimeout(function () {
+            label.textContent = original;
+          }, 1500);
+        });
+      });
+    </script>
+  </body>
+</html>
