@@ -12,9 +12,16 @@
 			<copyright>{year}</copyright>
 		
 		
-			<lastBuildDate>Sun, 15 Mar 2026 16:00:00 +0530</lastBuildDate>
+			<lastBuildDate>Wed, 30 Dec 2026 12:30:00 +0530</lastBuildDate>
 		
 			<atom:link href="https://itspawanhere.com/categories/technology/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ClosetAgain: Worn Once, Loved Twice</title>
+				<link>https://itspawanhere.com/posts/launching-closetagain/</link>
+				<pubDate>Wed, 30 Dec 2026 12:30:00 +0530</pubDate>
+				<guid>https://itspawanhere.com/posts/launching-closetagain/</guid>
+				<description>&lt;h1 id=&#34;introducing-closetagain&#34;&gt;Introducing ClosetAgain&lt;/h1&gt;&#xA;&lt;p&gt;Somewhere in your home, there is a garment bag.&lt;/p&gt;&#xA;&lt;p&gt;Inside it is an outfit you once loved more than almost anything you have ever worn. A lehenga that took weeks to choose. A sherwani that got fitted three times. A saree your whole family had an opinion about.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>PSFutureMail: Write Letters to Your Future Self</title>
 				<link>https://itspawanhere.com/posts/launching-psfuturemail/</link>

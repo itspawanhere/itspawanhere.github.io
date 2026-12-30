@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en-US" class="scroll-smooth">
+  <head><script>
+  (function () {
+    var t = localStorage.getItem('theme');
+    if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+  })();
+</script>
+
+
+
+  
+
+
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ClosetAgain: Worn Once, Loved Twice · Pawan Kumar</title>
+<meta name="description" content="Introducing ClosetAgain - a warm, simple marketplace where pre-loved wedding and festive outfits find their next celebration. List for free, get bids from people nearby, and give …" />
+<meta name="author" content="Pawan Kumar" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
+<link rel="canonical" href="https://itspawanhere.com/posts/launching-closetagain/" />
+<meta property="og:site_name" content="Pawan Kumar" />
+<meta property="og:title" content="ClosetAgain: Worn Once, Loved Twice · Pawan Kumar" />
+<meta property="og:description" content="Introducing ClosetAgain - a warm, simple marketplace where pre-loved wedding and festive outfits find their next celebration. List for free, get bids from people nearby, and give …" />
+<meta property="og:url" content="https://itspawanhere.com/posts/launching-closetagain/" />
+<meta property="og:type" content="article" />
+<meta property="og:image" content="https://itspawanhere.com/img/profile-picture_hu_7ba8d2901afa15a8.jpg" />
+<meta property="article:published_time" content="2026-12-30T12:30:00&#43;05:30" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="@itspawanhere" />
+
+
+
+<link rel="icon" type="image/x-icon" href="/icons/favicon.ico" />
+
+
+
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+<script type="text/x-mathjax-config">MathJax.Hub.Config({ tex2jax: { inlineMath: [['$','$'], ['\\(','\\)']] } });</script>
+
+<link rel="stylesheet" href="https://itspawanhere.com/css/app.min.750e2bf2182fff55aed39342e4c5605aa72e86a29aac8afc676faa7c25ae87e7.css" integrity="sha256-dQ4r8hgv/1Wu05NC5MVgWqcuhqKarIr8Z2+qfCWuh+c=" /></head>
+
+  <body class="relative min-h-screen flex flex-col">
+    <a href="#content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 btn-primary">Skip to content</a>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+  <div class="container-site flex h-16 items-center justify-between gap-4">
+    
+<a href="/" class="group flex items-center gap-3" aria-label="Pawan Kumar — home">
+  
+    
+    <img src="/img/profile-picture_hu_12e434fb0c2d660e.jpg" width="36" height="36" alt="" class="h-9 w-9 rounded-full object-cover ring-2 ring-white shadow-sm transition-transform duration-300 group-hover:scale-105 group-hover:rotate-3 dark:ring-gray-800" />
+  
+  <span class="text-[0.95rem] font-bold tracking-tight text-gray-900 dark:text-white">Pawan Kumar</span>
+</a>
+
+
+    <div class="flex items-center gap-1">
+      <nav class="hidden md:block" aria-label="Main">
+  <ul class="flex items-center gap-1">
+    
+    
+    <li>
+      <a href="/" class="nav-link " >Home</a>
+    </li>
+    
+    
+    <li>
+      <a href="/posts" class="nav-link active" aria-current="page">Posts</a>
+    </li>
+    
+    
+    <li>
+      <a href="/lists" class="nav-link " >Lists</a>
+    </li>
+    
+    
+    <li>
+      <a href="/resume" class="nav-link " >Resume</a>
+    </li>
+    
+    
+    <li>
+      <a href="/now" class="nav-link " >Now</a>
+    </li>
+    
+    
+    <li>
+      <a href="/contact" class="nav-link " >Contact</a>
+    </li>
+    
+  </ul>
+</nav>
+
+      <button class="icon-btn" aria-label="Toggle dark mode" title="Toggle dark mode" onclick="toggleTheme()">
+  <span class="theme-icon-light"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+</svg></span>
+  <span class="theme-icon-dark"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+</svg></span>
+</button>
+
+<script>
+  function toggleTheme() {
+    var dark = document.documentElement.classList.toggle('dark');
+    localStorage.setItem('theme', dark ? 'dark' : 'light');
+  }
+</script>
+
+      <button id="menu-toggle" class="icon-btn md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="menu-open"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</span>
+        <span class="menu-close hidden"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+</span>
+      </button>
+    </div>
+  </div>
+
+  
+  <nav id="mobile-menu" class="hidden md:hidden border-t border-gray-200/70 dark:border-gray-800/70 bg-white/95 dark:bg-gray-950/95 backdrop-blur-xl" aria-label="Mobile">
+    <ul class="container-site flex flex-col gap-1 py-3">
+      
+      <li><a href="/" class="nav-link block text-base ">Home</a></li>
+      
+      <li><a href="/posts" class="nav-link block text-base active">Posts</a></li>
+      
+      <li><a href="/lists" class="nav-link block text-base ">Lists</a></li>
+      
+      <li><a href="/resume" class="nav-link block text-base ">Resume</a></li>
+      
+      <li><a href="/now" class="nav-link block text-base ">Now</a></li>
+      
+      <li><a href="/contact" class="nav-link block text-base ">Contact</a></li>
+      
+    </ul>
+  </nav>
+</header>
+
+<script>
+  (function () {
+    var header = document.getElementById('site-header');
+    function onScroll() { header.classList.toggle('is-scrolled', window.scrollY > 8); }
+    document.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    var toggle = document.getElementById('menu-toggle');
+    var menu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', function () {
+      var open = menu.classList.toggle('hidden') === false;
+      toggle.setAttribute('aria-expanded', open);
+      toggle.querySelector('.menu-open').classList.toggle('hidden', open);
+      toggle.querySelector('.menu-close').classList.toggle('hidden', !open);
+      header.classList.toggle('is-scrolled', open || window.scrollY > 8);
+    });
+  })();
+</script>
+
+
+    <main id="content" class="flex-1">
+
+
+<div id="reading-progress-bar" class="fixed left-0 top-0 z-50 h-[3px] bg-gradient-to-r from-accent-500 via-fuchsia-500 to-pink-500" style="width: 0%;"></div>
+<script>
+  (function () {
+    var bar = document.getElementById('reading-progress-bar');
+    function updateProgress() {
+      var scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      var progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+      bar.style.width = progress + '%';
+    }
+    document.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
+  })();
+</script>
+
+
+<article class="container-prose pt-12 sm:pt-16">
+  <header>
+    
+    <a href="/posts/" class="group inline-flex items-center gap-1.5 text-sm font-medium text-gray-500 hover:text-accent-700 dark:text-gray-400 dark:hover:text-accent-300">
+      <span class="h-4 w-4 transition-transform group-hover:-translate-x-1"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+</svg>
+</span>
+      All posts
+    </a>
+    
+
+    
+    <div class="mt-8 flex flex-wrap gap-2">
+      <a href="/categories/technology/" class="chip-accent hover:bg-accent-100 dark:hover:bg-accent-500/20">Technology</a><a href="/categories/lifestyle/" class="chip-accent hover:bg-accent-100 dark:hover:bg-accent-500/20">Lifestyle</a><a href="/categories/sustainability/" class="chip-accent hover:bg-accent-100 dark:hover:bg-accent-500/20">Sustainability</a><a href="/categories/fashion/" class="chip-accent hover:bg-accent-100 dark:hover:bg-accent-500/20">Fashion</a>
+    </div>
+    
+
+    <h1 class="mt-5 text-4xl font-extrabold leading-[1.15] tracking-tight text-gray-900 sm:text-5xl dark:text-white">ClosetAgain: Worn Once, Loved Twice</h1>
+
+    
+    <p class="mt-5 text-xl leading-relaxed text-gray-600 dark:text-gray-400">Introducing ClosetAgain - a warm, simple marketplace where pre-loved wedding and festive outfits find their next celebration. List for free, get bids from people nearby, and give your lehenga or sherwani a second life.</p>
+    
+
+    <div class="mt-8 flex items-center gap-3 border-y border-gray-200 py-4 text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
+      
+        
+        <img src="/img/profile-picture_hu_e3c2c02330b01981.jpg" width="32" height="32" alt="" class="h-8 w-8 rounded-full object-cover" />
+      
+      <span class="font-semibold text-gray-900 dark:text-gray-100">Pawan Kumar</span>
+      <span aria-hidden="true">·</span>
+      <time datetime="2026-12-30" title='Wed, Dec 30, 2026, 12:30 PM IST'>December 30, 2026</time>
+      <span aria-hidden="true">·</span>
+      <span>6 min read</span>
+    </div>
+  </header>
+
+  
+
+
+  <div class="prose mt-10"><h1 id="introducing-closetagain">Introducing ClosetAgain</h1>
+<p>Somewhere in your home, there is a garment bag.</p>
+<p>Inside it is an outfit you once loved more than almost anything you have ever worn. A lehenga that took weeks to choose. A sherwani that got fitted three times. A saree your whole family had an opinion about.</p>
+<p>You wore it for one beautiful day.</p>
+<p>The photos came out wonderful. Everyone said you looked perfect.</p>
+<p>And then it went into the cupboard.</p>
+<p>It has been sitting there ever since.</p>
+<p><strong>ClosetAgain</strong> was built for that garment bag.</p>
+<hr>
+<h1 id="the-idea-behind-closetagain">The Idea Behind ClosetAgain</h1>
+<p>Indian wedding wear is extraordinary. Zari, zardozi, hand embroidery, heavy silks - pieces that artisans spend weeks creating.</p>
+<p>And yet most of these outfits are worn <strong>once</strong>.</p>
+<p>Maybe twice, if a cousin&rsquo;s wedding happens to fall in the same season.</p>
+<p>At the same time, just a few kilometres away, someone is looking for exactly that kind of outfit for their own big day - and quietly wondering how they will afford it.</p>
+<p>Two people.<br>
+Same city.<br>
+Sometimes the same street.<br>
+And no simple, trustworthy way to find each other.</p>
+<p>That gap is why ClosetAgain exists.</p>
+<hr>
+<h1 id="what-is-closetagain">What Is ClosetAgain?</h1>
+<p><a href="https://closetagain.com">ClosetAgain</a> is a marketplace for <strong>pre-loved wedding and festive wear</strong>.</p>
+<p>You list the outfit you no longer wear.<br>
+People nearby bid on it.<br>
+You pick the bid you like.<br>
+You meet, they try it, and it begins its second life.</p>
+<p>That&rsquo;s it.</p>
+<p>Our little promise is right there in the tagline:</p>
+<p><strong>Worn once, loved twice.</strong></p>
+<hr>
+<h1 id="something-for-everyone-in-the-family">Something for Everyone in the Family</h1>
+<p>Weddings are a family affair, and so is ClosetAgain.</p>
+<p><strong>Women</strong> - lehengas, sarees, salwar suits, anarkalis, shararas and ghararas, wedding gowns, and Indo-western looks.</p>
+<p><strong>Men</strong> - sherwanis, kurta sets, suits and tuxedos, and Indo-western outfits.</p>
+<p><strong>Girls</strong> - little lehengas, anarkalis, shararas, festive gowns, and more.</p>
+<p><strong>Boys</strong> - tiny sherwanis, kurta sets, and suits.</p>
+<p>Kids outgrow their festive clothes almost every season. Those outfits deserve to be worn far more than once.</p>
+<hr>
+<h1 id="how-it-works">How It Works</h1>
+<p>We wanted ClosetAgain to feel as easy as telling a friend, <em>&ldquo;Hey, I have something you might love.&rdquo;</em></p>
+<h2 id="1-list-your-outfit---for-free">1. List Your Outfit - For Free</h2>
+<p>Add a few photos, a short video, and the details - size, brand, colour, fabric, condition - along with your asking price.</p>
+<p>Listing costs nothing.</p>
+<p>The short video matters more than you think. It shows buyers the outfit is real, how it moves, and how the embroidery catches the light.</p>
+<h2 id="2-receive-bids">2. Receive Bids</h2>
+<p>Buyers see your asking price and the current top bid, and place their offers.</p>
+<p>Bids are visible to everyone, but bidder names stay hidden, so the whole thing always feels fair.</p>
+<p>And here is the part we love: <strong>buyers never pay to bid.</strong> Not a single rupee.</p>
+<h2 id="3-accept-the-bid-you-like">3. Accept the Bid You Like</h2>
+<p>When a bid feels right, accept it.</p>
+<p>Want a little more? Send a counter-offer instead. It stays open for 24 hours.</p>
+<h2 id="4-meet-try-and-hand-it-over">4. Meet, Try, and Hand It Over</h2>
+<p>Once you accept, you both get each other&rsquo;s number. You chat on WhatsApp, meet somewhere comfortable, and the buyer sees the outfit in person before paying.</p>
+<p>No shipping.<br>
+No surprises.<br>
+No &ldquo;it looked different in the photos.&rdquo;</p>
+<p>Just two people, one outfit, and a handshake.</p>
+<hr>
+<h1 id="simple-honest-pricing">Simple, Honest Pricing</h1>
+<p>We kept the money part as simple as we possibly could.</p>
+<p><strong>Browsing is free.</strong><br>
+<strong>Bidding is free.</strong><br>
+<strong>Listing is free.</strong></p>
+<p>The only time anyone pays is when a seller accepts a bid. At that point, the seller pays a small unlock fee to get the buyer&rsquo;s number:</p>
+<p><strong>5% of the accepted bid, or ₹100 - whichever is higher.</strong></p>
+<p>So if your lehenga sells for ₹5,000, the fee is ₹250.<br>
+You keep the remaining ₹4,750.</p>
+<p>The buyer pays you directly. <strong>We never take a cut of your outfit&rsquo;s price.</strong></p>
+<p>And if a buyer goes quiet, you can move on to the next bidder without paying again. One fee covers up to three buyers on the same listing.</p>
+<p>No subscriptions.<br>
+No hidden charges.<br>
+No fine print.</p>
+<hr>
+<h1 id="built-on-trust">Built on Trust</h1>
+<p>Buying a pre-loved outfit is personal. You are trusting a stranger with something that will be part of your biggest day.</p>
+<p>So we take trust seriously.</p>
+<h3 id="every-listing-is-reviewed-by-a-real-person">Every Listing Is Reviewed by a Real Person</h3>
+<p>Not just an algorithm. Someone on our team looks at every single listing, usually within a day.</p>
+<h3 id="real-photos-and-a-real-video">Real Photos and a Real Video</h3>
+<p>Listings show the actual outfit - not a catalogue image borrowed from somewhere else.</p>
+<h3 id="invoice-attached">Invoice Attached</h3>
+<p>If you still have the original invoice, you can upload it. It stays completely private and is never shown to anyone, but your listing earns an <strong>&ldquo;Invoice attached&rdquo;</strong> tag that tells buyers it&rsquo;s genuine.</p>
+<h3 id="see-it-before-you-pay">See It Before You Pay</h3>
+<p>Because you meet in person, the buyer can check every stitch, every bead, and the fit before any money changes hands.</p>
+<hr>
+<h1 id="why-it-matters">Why It Matters</h1>
+<p>Every time an outfit finds a second home, three good things happen.</p>
+<p><strong>Someone gets to celebrate beautifully</strong> - without spending months of savings on a single day.</p>
+<p><strong>Someone gets back a part of what they spent</strong> - and frees up space in their cupboard and their heart.</p>
+<p><strong>The planet breathes a little easier</strong> - because one less heavily dyed, heavily embellished garment needs to be made for a single evening.</p>
+<p>And your memories?</p>
+<p>They stay exactly where they are. In the photos, in the stories, in the people who were there. An outfit moving on doesn&rsquo;t take any of that away.</p>
+<p>If anything, it adds a new chapter.</p>
+<hr>
+<h1 id="who-closetagain-is-for">Who ClosetAgain Is For</h1>
+<p>• The bride whose lehenga has been waiting in a garment bag since the wedding<br>
+• The groom with a sherwani he wore for exactly six hours<br>
+• Parents whose kids outgrew their festive clothes before the season was even over<br>
+• Anyone attending a wedding who wants to look stunning without stretching the budget<br>
+• People who love beautiful craftsmanship and want it worn, not stored away<br>
+• Anyone who believes good things should last longer</p>
+<hr>
+<h1 id="the-app-is-on-its-way">The App Is on Its Way</h1>
+<p>ClosetAgain is live on the web today at <strong><a href="https://closetagain.com">https://closetagain.com</a></strong>.</p>
+<p>The Android app has been submitted to the Play Store and is waiting for review as I write this. It should be in your hands very soon, and the iPhone app will follow later in 2027.</p>
+<p>Until then, everything works beautifully right in your browser.</p>
+<hr>
+<h1 id="open-that-garment-bag">Open That Garment Bag</h1>
+<p>So here is a small request.</p>
+<p>Tonight, open that cupboard.</p>
+<p>Take out the outfit you have been saving &ldquo;for something.&rdquo;</p>
+<p>Shake it out. Hold it up near a window. Remember how it felt to wear it.</p>
+<p>Then take a few photos, record a short video, and give it a chance to be part of someone else&rsquo;s happiest day.</p>
+<p>And if you are the one searching for the perfect outfit for an upcoming wedding, come take a look. Your dream lehenga or sherwani might already be waiting a few streets away.</p>
+<p>Start here:</p>
+<p><strong><a href="https://closetagain.com">https://closetagain.com</a></strong></p>
+<p>Made with love in Bangalore.</p>
+<p>List.<br>
+Bid.<br>
+Celebrate again.</p>
+</div>
+
+  
+  <footer class="mt-14 flex flex-wrap items-center gap-2">
+    <span class="mr-1 text-sm font-semibold text-gray-500 dark:text-gray-400">Tags</span>
+    <a href="/tags/closetagain/" class="chip">#ClosetAgain</a><a href="/tags/wedding-wear/" class="chip">#Wedding Wear</a><a href="/tags/pre-loved-fashion/" class="chip">#Pre-Loved Fashion</a><a href="/tags/sustainable-fashion/" class="chip">#Sustainable Fashion</a><a href="/tags/marketplace/" class="chip">#Marketplace</a>
+  </footer>
+  
+
+  
+  <nav class="mt-14 grid gap-4 sm:grid-cols-2" aria-label="More posts">
+    <div class="hidden sm:block"></div>
+    
+    <a href="/posts/launching-psfuturemail/" class="card card-hover group p-5 sm:text-right">
+      <span class="text-xs font-semibold uppercase tracking-wider text-gray-400">Older →</span>
+      <span class="mt-1 block font-semibold leading-snug text-gray-900 group-hover:text-accent-700 dark:text-gray-100 dark:group-hover:text-accent-300">PSFutureMail: Write Letters to Your Future Self</span>
+    </a>
+    
+  </nav>
+  
+
+  <div class="mt-14">
+    
+    
+  
+    <div class="giscus-comment">
+    <script
+      src="https://giscus.app/client.js"
+      data-repo="itspawanhere/itspawanhere.github.io"
+      data-repo-id="R_kgDOJ2qPrQ="
+      data-category="General"
+      data-category-id="DIC_kwDOJ2qPrc4CfI9b"
+      data-mapping="pathname"
+      data-strict="1"
+      data-reactions-enabled="1"
+      data-emit-metadata="0"
+      data-input-position="top"
+      data-theme="preferred_color_scheme"
+      data-lang="en"
+      
+        data-loading="lazy"
+      
+      crossorigin="anonymous"
+      async
+    >
+    </script>
+</div>
+  
+
+    
+  
+    <div class="disqus-comment">
+    </div>
+  
+
+  </div>
+</article>
+
+
+    </main><footer class="mt-24 border-t border-gray-200/80 dark:border-gray-800/80">
+  <div class="container-site flex flex-col items-center justify-between gap-6 py-10 sm:flex-row">
+    <div class="text-center text-sm text-gray-500 sm:text-left dark:text-gray-500">
+  <p>© 2026 Pawan Kumar. All rights reserved.</p>
+  <p class="mt-1 text-xs text-gray-400 dark:text-gray-600">Built with Hugo &amp; Tailwind CSS.</p>
+</div>
+
+    <ul class="flex items-center gap-1">
+  
+  <li>
+    <a href="https://twitter.com/itspawanhere" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="Twitter" title="Twitter">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg>
+
+    </a>
+  </li>
+  
+  <li>
+    <a href="https://linkedin.com/in/itspawanhere" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+
+    </a>
+  </li>
+  
+  <li>
+    <a href="https://github.com/itspawanhere" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.3-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+
+    </a>
+  </li>
+  
+  <li>
+    <a href="mailto:pawanwrites93@gmail.com" class="icon-btn"  aria-label="Email" title="Email">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+
+    </a>
+  </li>
+  
+  
+    
+    <li>
+      <a href="/posts/index.xml" class="icon-btn" aria-label="RSS feed" title="RSS feed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+</a>
+    </li>
+    
+  
+</ul>
+
+  </div>
+</footer>
+<script>
+      document.addEventListener('click', function (event) {
+        const button = event.target.closest('.copy-code-button');
+        if (!button) return;
+
+        const wrapper = button.closest('.code-block-wrapper');
+        const code = wrapper.querySelector('pre');
+        if (!code) return;
+
+        navigator.clipboard.writeText(code.innerText).then(function () {
+          const label = button.querySelector('.copy-label');
+          const original = label.textContent;
+          label.textContent = 'Copied!';
+          setTimeout(function () {
+            label.textContent = original;
+          }, 1500);
+        });
+      });
+    </script>
+  </body>
+</html>

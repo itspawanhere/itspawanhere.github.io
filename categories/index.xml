@@ -12,14 +12,35 @@
 			<copyright>{year}</copyright>
 		
 		
-			<lastBuildDate>Sun, 15 Mar 2026 16:00:00 +0530</lastBuildDate>
+			<lastBuildDate>Wed, 30 Dec 2026 12:30:00 +0530</lastBuildDate>
 		
 			<atom:link href="https://itspawanhere.com/categories/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Fashion</title>
+				<link>https://itspawanhere.com/categories/fashion/</link>
+				<pubDate>Wed, 30 Dec 2026 12:30:00 +0530</pubDate>
+				<guid>https://itspawanhere.com/categories/fashion/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Lifestyle</title>
 				<link>https://itspawanhere.com/categories/lifestyle/</link>
-				<pubDate>Sun, 15 Mar 2026 16:00:00 +0530</pubDate>
+				<pubDate>Wed, 30 Dec 2026 12:30:00 +0530</pubDate>
 				<guid>https://itspawanhere.com/categories/lifestyle/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Sustainability</title>
+				<link>https://itspawanhere.com/categories/sustainability/</link>
+				<pubDate>Wed, 30 Dec 2026 12:30:00 +0530</pubDate>
+				<guid>https://itspawanhere.com/categories/sustainability/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Technology</title>
+				<link>https://itspawanhere.com/categories/technology/</link>
+				<pubDate>Wed, 30 Dec 2026 12:30:00 +0530</pubDate>
+				<guid>https://itspawanhere.com/categories/technology/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -41,13 +62,6 @@
 				<link>https://itspawanhere.com/categories/reflection/</link>
 				<pubDate>Sun, 15 Mar 2026 16:00:00 +0530</pubDate>
 				<guid>https://itspawanhere.com/categories/reflection/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Technology</title>
-				<link>https://itspawanhere.com/categories/technology/</link>
-				<pubDate>Sun, 15 Mar 2026 16:00:00 +0530</pubDate>
-				<guid>https://itspawanhere.com/categories/technology/</guid>
 				<description></description>
 			</item>
 			<item>
